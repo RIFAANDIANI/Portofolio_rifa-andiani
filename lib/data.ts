@@ -33,8 +33,8 @@ export const profile = {
   ],
 };
 export const contact = {
-  email: "rifaandiani123@gmail.com",
-  phone: "0895-3953-13121",
+  email: "rifaandianimy@gmail.com",
+  phone: "0881-0233-37904",
   instagram: "rfndianiiii_",
   instagramUrl: "https://instagram.com/rfndianiiii_",
   linkedin: "https://www.linkedin.com/in/rifaandianimeilawatiyulianto/",
